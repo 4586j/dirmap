@@ -1,0 +1,26 @@
+# 构建产物
+/dirmap.exe
+*.exe
+*.exe~
+*.test
+*.out
+
+# 本地运行时索引数据库（SQLite WAL）
+/data/*.db
+/data/*.db-shm
+/data/*.db-wal
+
+# 本地私有配置（仓库仅保留 dirmap.example.json）
+/dirmap.json
+
+# 冗余 Everything SDK 压缩包与各语言示例工程（运行时仅需 lib/Everything64.dll）
+/lib/sdk/
+/lib/Everything-SDK.zip
+
+# IDE / OS 临时文件
+.idea/
+.vscode/
+*.swp
+*.tmp
+Thumbs.db
+.DS_Store

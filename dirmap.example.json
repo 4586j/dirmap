@@ -1,0 +1,45 @@
+{
+  "db_path": "E:\\tools\\dirmap\\data\\dirmap.db",
+  "map_dirs": [
+    "D:\\map",
+    "E:\\map"
+  ],
+  "write_roots": [
+    "D:\\map",
+    "E:\\map"
+  ],
+  "sensitive_paths": [
+    "D:\\secrets\\api_keys.txt",
+    "E:\\private\\tokens.json"
+  ],
+  "prune_dirs": [
+    "node_modules",
+    ".git",
+    "target",
+    "__pycache__",
+    "$RECYCLE.BIN",
+    "System Volume Information",
+    "WindowsApps",
+    "Steam",
+    "SteamLibrary",
+    "WeGameApps",
+    ".venv",
+    "venv",
+    "dist",
+    "build",
+    ".idea",
+    ".vscode",
+    "WinSxS",
+    "Installer",
+    "Package Cache"
+  ],
+  "extra_tag_rules": [
+    {
+      "pattern": "(?i)flutter",
+      "tag": "Flutter"
+    }
+  ],
+  "everything_dll": "E:\\tools\\dirmap\\lib\\Everything64.dll",
+  "diskwatch_exe": "D:\\al\\tools\\diskwatch\\bin\\diskwatch.exe",
+  "diskwatch_db": "D:\\al\\tools\\diskwatch\\bin\\data\\diskwatch.db"
+}
